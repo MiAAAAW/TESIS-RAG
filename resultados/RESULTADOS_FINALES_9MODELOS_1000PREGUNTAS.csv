@@ -1,0 +1,10 @@
+modelo,faithfulness,answer_relevancy,context_precision,context_recall,tiempo_minutos
+claude-sonnet-4,0.9704,0.7428,0.6239,0.7122,
+claude-opus-4,0.965,0.7408,0.6222,0.7199,
+deepseek-coder,0.9597,0.7389,0.6183,0.7153,79.98
+grok-3,0.9595,0.7398,0.6221,0.7172,78.53
+deepseek-chat,0.9567,0.7339,0.6212,0.7142,304.32
+claude-haiku-35,0.9558,0.741,0.6188,0.7268,83.32
+deepseek-reasoner,0.9491,0.7546,0.6146,0.7108,112.06
+grok-3-mini,0.9345,0.6446,0.6204,0.7182,128.85
+grok-4,0.9163,0.5777,0.6235,0.7162,120.05

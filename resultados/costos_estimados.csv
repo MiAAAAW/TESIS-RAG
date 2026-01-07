@@ -1,0 +1,10 @@
+modelo,costo_input_usd,costo_output_usd,costo_total_usd
+claude-opus-4,30.0,15.0,45.0
+claude-sonnet-4,6.0,3.0,9.0
+claude-haiku-35,0.5,0.25,0.75
+deepseek-chat,0.28,0.056,0.336
+deepseek-reasoner,1.1,0.438,1.538
+deepseek-coder,0.28,0.056,0.336
+grok-3,6.0,3.0,9.0
+grok-3-mini,0.6,0.1,0.7
+grok-4,6.0,3.0,9.0

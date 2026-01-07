@@ -1,0 +1,10 @@
+modelo,tiempo_rag_minutos,preguntas,segundos_por_pregunta_rag
+claude-opus-4,65,1000,3.9
+claude-sonnet-4,53,1000,3.18
+claude-haiku-35,40,1000,2.4
+deepseek-chat,63,1000,3.78
+deepseek-reasoner,57,1000,3.42
+deepseek-coder,45,1000,2.7
+grok-3,39,1000,2.34
+grok-3-mini,117,1000,7.02
+grok-4,182,1000,10.92
